@@ -163,7 +163,7 @@
 ## 📫 Связаться со мной
 
 - Телеграмм: [@lubovv_g](https://t.me/lubovv_g)
-- Email: [lubovv.glotova@yandex.ru](lubovv.glotova@yandex.ru)
+- Email: lubovv.glotova@yandex.ru 
 - HH.ru: [Резюме](https://chelyabinsk.hh.ru/resume/558b8ca1ff0fbaf1a80039ed1f574e63493361)
 - GitHub: [Aki356](https://github.com/Aki356)
 
