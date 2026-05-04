@@ -145,11 +145,17 @@
 ## 📊 GitHub статистика
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aki356&show_icons=true&theme=tokyonight" alt="GitHub stats" />
+  <img 
+    src="https://github-readme-stats.vercel.app/api?username=Aki356&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" 
+    alt="GitHub stats" 
+  />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aki356&layout=compact&theme=tokyonight" alt="Top languages" />
+  <img 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aki356&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" 
+    alt="Top languages" 
+  />
 </p>
 
 ---
